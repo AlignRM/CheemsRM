@@ -36,7 +36,7 @@ pip install -e .
 For generative evaluation, install CheemsRM and vLLM together in a supported vLLM environment.
 
 ```bash
-pip install -e . 'vllm==0.34.0'
+pip install -e . 'vllm==0.35.0'
 ```
 
 Load models and checkpoints only from sources you trust. The checkpoint-loading issue still has no published fix. [Accelerate security advisory](https://github.com/advisories/GHSA-4j2p-28q2-5m79)

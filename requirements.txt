@@ -1,5 +1,5 @@
 accelerate[deepspeed]==1.16.0
-transformers[chat-template,sentencepiece]==5.22.2
+transformers[chat-template,sentencepiece]==5.25.0
 colorama
 datasets
 jsonargparse
